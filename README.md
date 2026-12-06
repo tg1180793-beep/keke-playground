@@ -45,7 +45,7 @@ The five faces in this playground are the same ones I'm planning for the real sc
 
 ## I'd love your advice
 
-I'm sharing this because I want honest direction from people who have been here before. If you have a minute, please open an issue or comment on the pinned **"Advice wanted"** issue:
+I'm sharing this because I want honest direction from people who have been here before. If you have a minute, please comment on the **[Advice wanted](https://github.com/tg1180793-beep/keke-playground/issues/1)** issue or open a new one:
 
 1. **Learning path**: as a high schooler who builds with AI, what should I actually learn myself so I'm not just copying? Which fundamentals mattered most for you?
 2. **The robot**: ESP32-S3 face, then servos, then voice. Is that a sensible order? What would you change?
